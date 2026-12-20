@@ -1,1 +1,1 @@
-print("Ezzayak")
+print("Ezzayak"),print("lol")
